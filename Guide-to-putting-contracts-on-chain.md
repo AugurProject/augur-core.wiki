@@ -3,7 +3,7 @@
 2. add the data and api addresses to the extern sections of other function contracts
 3  setup whitelists & add the function contract addresses to the data & api contract whitelists
 
-# Add contract to chain if not using Chris's script
+ ### Add contract to chain if not using Chris's script
 
 Adding contract to Geth chain guide:
 
