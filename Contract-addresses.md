@@ -11,3 +11,5 @@ expiringEvents.se address = '0x9c2632f8e8ff4a326b1258fb42620f6d43e8cd92'
 fxpFunctions.se address = '0x63254747f8907121890bba837c7c4d725253d6a2'
 
 markets.se address = '0x2175530afa29cbd3dcc6d4a039ed20a62ea8e7cc'
+
+reporting.se address = '0xab9ac60e63b06467ca78ee701c928c6b739c1e96'
