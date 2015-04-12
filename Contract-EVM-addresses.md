@@ -1,13 +1,13 @@
 contract | address
 ---------|--------
-cash.se | 0x0ded2438dafadc7b0d3c84fcde8c71ecf7fef45d
-info.se | 0x0ded2438dafadc7b0d3c84fcde8c71ecf7fef45d
-branches.se | 0x0ded2438dafadc7b0d3c84fcde8c71ecf7fef45d
-events.se | 0x928281eabde427644baffc5cdf6c0b638dc48686
-expiringEvents.se | 0xc06bee87c33fbfb797c706c4255f1893823eacf8
-fxpFunctions.se | 0xc06bee87c33fbfb797c706c4255f1893823eacf8
-markets.se | 0x4298e15f5b3affa6d2b103a1dce019490941f234
-reporting.se | 0x8c1f153615235645a60bb121855b55569de5a982
+cash.se | 0x559b098076d35ddc7f5057bf28eb20d9cf183a99
+info.se | 0x84ad0e89dbbbdfb18a59954addf10ad501525a01
+branches.se | 0x2440e4769deb9fd3fd528884b95dc76e4e3482cf
+events.se | 0xf21a54811de022ef6cebd72f67f70a4eb3078b36
+expiringEvents.se | 0xdb49e30a1e89cf0df9864de3874df484e9a13cbc
+fxpFunctions.se | 0x82695a58b84bbcc90372d06e9b1d599ca2dd60cd
+markets.se | 0xf21a54811de022ef6cebd72f67f70a4eb3078b36
+reporting.se | 0x077a62708b4369ef705ccdf814308667e162ee84
 checkQuorum.se | 0x036c0c5854651b3cd32f271b0abe2b566780909a
 buy&sellShares.se | 0xc9de896c525c080f11f4538d96d431484e7ababc
 createBranch.se | 0xc2f94b99fecf54699cd55257ac1725c1e1c59274
