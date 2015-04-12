@@ -15,3 +15,4 @@ p2pWagers.se | 0x7cf4fa21d1ccbda89f34aae873175c3c04c7c9e6
 sendReputation.se | 0x00df84e22b0065ce3fde27762eef7c2db08403a3
 transferShares.se | 0x2d341b2ac2afbf52cd45561d740b481e4814940e
 makeReports.se | 0x692adaf114ace3fde9209b46f0bad12c270a4624
+createEvent.se | 0x53d83dc17c74eae3c9c000093aa44aaff2b70059
