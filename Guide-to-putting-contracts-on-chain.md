@@ -7,7 +7,7 @@
 
 Adding contract to Geth chain guide:
 
-```
+```javascript
 var evm = '0x...';
 var coinbase = eth.coinbase
 var gas_amount = a big number
