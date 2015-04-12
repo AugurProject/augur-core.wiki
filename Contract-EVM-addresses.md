@@ -10,3 +10,8 @@ markets.se | 0x10ab7fbca03bad3f85a8b3dc4af446c2789dadf2
 reporting.se | 0x81b88426c35fd1219fd4c55dd79006bda4680648
 checkQuorum.se | 0x036c0c5854651b3cd32f271b0abe2b566780909a
 buy&sellShares.se | 0xc9de896c525c080f11f4538d96d431484e7ababc
+createBranch.se | 0xc2f94b99fecf54699cd55257ac1725c1e1c59274
+p2pWagers.se | 0x7cf4fa21d1ccbda89f34aae873175c3c04c7c9e6
+sendReputation.se | 0x00df84e22b0065ce3fde27762eef7c2db08403a3
+transferShares.se | 0x2d341b2ac2afbf52cd45561d740b481e4814940e
+makeReports.se | 0x692adaf114ace3fde9209b46f0bad12c270a4624
