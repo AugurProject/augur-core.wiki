@@ -8,12 +8,12 @@ expiringEvents.se | 0xb7b617b776e66cbae79606d2b6221501ad110090
 fxpFunctions.se | 0x82695a58b84bbcc90372d06e9b1d599ca2dd60cd
 markets.se | 0x9d8b4e6da4e917e7b951f372e66b1012b203e30e
 reporting.se | 0x175d90d83deec9e5b75cef6b0659958fe2fd24b1
-checkQuorum.se |
+checkQuorum.se | 0xdb609952cc948372d85081665d176d2c506c3591
 buy&sellShares.se | 0xd89134277d395df906b06c2a7677fd97106bac6d
 createBranch.se | 0xb01164d8174e6ce6ea5589824dca4e0acb92d26d
-p2pWagers.se |
-sendReputation.se |
-transferShares.se |
-makeReports.se |
+p2pWagers.se | 0x8b504a36f5dcd5debab695bd9474d47693195141
+sendReputation.se | 0x9ba9fd49e9398bb756e5bcc4d7daec5efcca42c8
+transferShares.se | 0xda588186e874e3d39b3884367342e98d3df0dfc1
+makeReports.se | 0xa66d31612c2e716ab9633a8ba886686b3777d99a
 createEvent.se | 0x134ae8c13f9955c205da87ea49c4d21612ff5c14
 createMarket.se | 0x31298c07334febd45584d24797ced02bc54777ca
