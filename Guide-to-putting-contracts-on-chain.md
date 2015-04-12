@@ -1,7 +1,7 @@
-0. add whitelist functions to contracts (already done for all currently needed)
-1. compile and load data and api contracts onto chain (hint: use Chris's load_contract.py script)
-2. add the data and api addresses to the extern sections of other function contracts
-3  setup whitelists & add the function contract addresses to the data & api contract whitelists
+1. add whitelist functions to contracts (already done for all currently needed)
+2. compile and load data and api contracts onto chain (hint: use Chris's load_contract.py script)
+3. add the data and api addresses to the extern sections of other function contracts
+4. setup whitelists & add the function contract addresses to the data & api contract whitelists
 
 ### Add contract to chain if not using Chris's script
 
