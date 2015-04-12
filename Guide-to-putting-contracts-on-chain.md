@@ -7,6 +7,7 @@
 
 Adding contract to Geth chain guide:
 
+```
 var evm = '0x...';
 var coinbase = eth.coinbase
 var gas_amount = a big number
@@ -16,3 +17,4 @@ var Contract = web3.eth.contract(desc);
 contract = new Contract(address);
 contract.call({"from": coinbase}).faucet().toNumber();
 eth.getCode(address);
+```
