@@ -17,3 +17,4 @@ transferShares.se | 0xda588186e874e3d39b3884367342e98d3df0dfc1
 makeReports.se | 0xa66d31612c2e716ab9633a8ba886686b3777d99a
 createEvent.se | 0x134ae8c13f9955c205da87ea49c4d21612ff5c14
 createMarket.se | 0x31298c07334febd45584d24797ced02bc54777ca
+closeMarket.se | 0xfd7baeaae87c0a9833d1d9840d8f4be554f4a9fa
