@@ -19,7 +19,7 @@ createEvent.se | 0x134ae8c13f9955c205da87ea49c4d21612ff5c14
 createMarket.se | 0x31298c07334febd45584d24797ced02bc54777ca
 closeMarket.se | 0xfd7baeaae87c0a9833d1d9840d8f4be554f4a9fa
 consensus/interpolate.se | 0x13aad6f5573db896e589d2fdef22da8c5033141d
-consensus/center.se | 0xe9d61cfdc67115372a78578b3d1082e8911419d9
+consensus/center.se | 0x63faff743ab0398524c08a435f94ceb91352ba58
 consensus/score.se | 0x5c90e13b3cdfb498945f10b60b140259e06a2651
 consensus/adjust.se | 0xa59e9d9b48f462135f7e971ab370d3e156fd3b37
 consensus/resolve.se | 0x63faff743ab0398524c08a435f94ceb91352ba58
