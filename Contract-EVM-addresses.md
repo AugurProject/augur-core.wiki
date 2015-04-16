@@ -24,3 +24,9 @@ consensus/score.se | 0x5c90e13b3cdfb498945f10b60b140259e06a2651
 consensus/adjust.se | 0xa59e9d9b48f462135f7e971ab370d3e156fd3b37
 consensus/resolve.se | 0x63faff743ab0398524c08a435f94ceb91352ba58
 consensus/payout.se | 0x88cae18facdaa0f3d0839d3f8a8874f2fa8c54cf
+consensus/redeem_interpolate.se |
+consensus/redeem_center.se |
+consensus/redeem_score.se |
+consensus/redeem_adjust.se |
+consensus/redeem_resolve.se |
+consensus/redeem_payout.se |
