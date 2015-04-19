@@ -15,8 +15,8 @@ p2pWagers.se | 0x85e782b1ce91a1c0d8fdf93b0e9dfe52dc6ee5ef
 sendReputation.se | 0x8d4bb333a4b859c776994967ed6223b01dcd3a74
 transferShares.se | 0x63ee2b82fe40e1e103d130b4c2209d68cf047c93
 makeReports.se | 0xf45288dc3235e71e2504fd760ff745a4085584ad
-createEvent.se | 0x111aacc4a19283210f5dadd6349251da090de7bf
-createMarket.se |
+createEvent.se | 0x974eba6c2da8cb61d228054efdaffe844dfa1c55
+createMarket.se | 0x3429a0045a15870bc1c3ac22b375f71c6afee5b3
 closeMarket.se |
 interpolate.se |
 center.se |
