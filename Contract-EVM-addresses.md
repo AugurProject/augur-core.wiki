@@ -3,7 +3,7 @@ contract | address
 cash.se | 0xf1d413688a330839177173ce98c86529d0da6e5c
 info.se | 0x910b359bb5b2c2857c1d3b7f207a08f3f25c4a8b
 branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
-events.se |
+events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se |
 fxpFunctions.se |
 markets.se |
