@@ -6,7 +6,7 @@ branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
 events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se | 0xd85f31c7688577f21af4dd278a1c0ce31174b0ef
 fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
-markets.se | 0xb92f62792241047740f6ccaf22077da0a7ca9e18
+markets.se | 0x79652f18f281c113fac20e8434e223228340e383
 reporting.se | 0xd1f7f020f24abca582366ec80ce2fef6c3c22233
 checkQuorum.se |
 buy&sellShares.se |
@@ -16,7 +16,7 @@ sendReputation.se |
 transferShares.se |
 makeReports.se |
 createEvent.se | 0x4bef64bebfe3acb7c1f6a67c1abd17aad77a103f
-createMarket.se | 0xb92f62792241047740f6ccaf22077da0a7ca9e18
+createMarket.se |
 closeMarket.se |
 interpolate.se |
 center.se |
