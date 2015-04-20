@@ -5,7 +5,7 @@ info.se | 0x910b359bb5b2c2857c1d3b7f207a08f3f25c4a8b
 branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
 events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se |
-fxpFunctions.se |
+fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
 markets.se |
 reporting.se |
 checkQuorum.se |
