@@ -16,7 +16,7 @@ sendReputation.se |
 transferShares.se |
 makeReports.se |
 createEvent.se | 0x4bef64bebfe3acb7c1f6a67c1abd17aad77a103f
-createMarket.se |
+createMarket.se | 0x79652f18f281c113fac20e8434e223228340e383
 closeMarket.se |
 interpolate.se |
 center.se |
