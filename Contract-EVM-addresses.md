@@ -15,7 +15,7 @@ p2pWagers.se |
 sendReputation.se |
 transferShares.se |
 makeReports.se |
-createEvent.se |
+createEvent.se | 0x4bef64bebfe3acb7c1f6a67c1abd17aad77a103f
 createMarket.se |
 closeMarket.se |
 interpolate.se |
