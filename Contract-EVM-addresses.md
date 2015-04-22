@@ -28,7 +28,7 @@ makeReports.se | 0x793d12aa685fd66775b9542af7111f0a57bbb7c0
 createEvent.se | 0x4bef64bebfe3acb7c1f6a67c1abd17aad77a103f
 createMarket.se | 0x062e87b42cce6c3ba6eefeeded1ca3d1e2e756c7
 closeMarket.se | 0xf365b989d905a63157af2885c3d5bf03d68be3cb
-dispatch.se | 
+dispatch.se |
 
 Consensus
 ---------
@@ -43,7 +43,7 @@ adjust.se | 0xfd268b3d161e0af75e487950d44e23c91229eb7f
 resolve.se | 0x82a0ce86301c4f1832f78a324c20dd981e21d57b
 payout.se | 0x0a4184e2bc58669fb78a9bcee0cc1ab0da9d3ce3
 redeem_interpolate.se |
-redeem_center.se |
+redeem_center.se | 
 redeem_score.se |
 redeem_adjust.se |
 redeem_resolve.se |
