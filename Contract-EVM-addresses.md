@@ -11,24 +11,24 @@ expiringEvents.se | 0x61d90fd4c1c3502646153003ec4d5c177de0fb58
 fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
 markets.se | 0x65100915863c7c8d83cc3298d0b15880a01b1eda
 reporting.se | 0xd1f7f020f24abca582366ec80ce2fef6c3c22233
-whitelist.se |
+whitelist.se | 0x21dbe4a05a9174e96e6c6bc1e05a7096338cb0d6
 
 Functions
 ---------
 
 contract | address
 ---------|--------
-checkQuorum.se |
-buy&sellShares.se |
-createBranch.se |
-p2pWagers.se |
-sendReputation.se |
-transferShares.se |
-makeReports.se |
+checkQuorum.se | 0xa0f9b118329cf0c6d300140f51195961e5c30044
+buy&sellShares.se | 0x04f063bfbd102f58b514d1cbd2843882e210ba83
+createBranch.se | 0x4ff62a9697c0935409220aec6e59ee07c46e0145
+p2pWagers.se | 0x45077327d89f04c8b892ae0872e5c31fc0447288
+sendReputation.se | 0xdd51f21a5abdd335aa629406aab7a6d54082a36f
+transferShares.se | 0x062e87b42cce6c3ba6eefeeded1ca3d1e2e756c7
+makeReports.se | 0x793d12aa685fd66775b9542af7111f0a57bbb7c0
 createEvent.se | 0x4bef64bebfe3acb7c1f6a67c1abd17aad77a103f
-createMarket.se |
-closeMarket.se |
-dispatch.se |
+createMarket.se | 0x062e87b42cce6c3ba6eefeeded1ca3d1e2e756c7
+closeMarket.se | 0xf365b989d905a63157af2885c3d5bf03d68be3cb
+dispatch.se | 
 
 Consensus
 ---------
