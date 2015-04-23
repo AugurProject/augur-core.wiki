@@ -46,5 +46,5 @@ redeem_interpolate.se |
 redeem_center.se | 
 redeem_score.se |
 redeem_adjust.se |
-redeem_resolve.se |
+redeem_resolve.se | 0xa9b43b17ed17106f075960f9b9af38c330df9471
 redeem_payout.se | 0xe995724195e58489f75c2e12247ce28bf50a5245
