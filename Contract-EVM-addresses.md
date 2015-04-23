@@ -44,7 +44,7 @@ resolve.se | 0x82a0ce86301c4f1832f78a324c20dd981e21d57b
 payout.se | 0x0a4184e2bc58669fb78a9bcee0cc1ab0da9d3ce3
 redeem_interpolate.se | 0x6e87d29e2b80d1cfeff57f782dcb57cd2cc15d2d
 redeem_center.se | 0x1f0571210c03efb7a616ed8a29d408a81cefe846
-redeem_score.se |
+redeem_score.se | 0xcd2f28fe067ea3cdc3b55f1a1e62cb347118b04c
 redeem_adjust.se | 0x562cc65e8d901f03bbeb6d83011bbd48ad1d377e
 redeem_resolve.se | 0xa9b43b17ed17106f075960f9b9af38c330df9471
 redeem_payout.se | 0xe995724195e58489f75c2e12247ce28bf50a5245
