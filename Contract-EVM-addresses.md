@@ -47,4 +47,4 @@ redeem_center.se |
 redeem_score.se |
 redeem_adjust.se |
 redeem_resolve.se |
-redeem_payout.se |
+redeem_payout.se | 0xe995724195e58489f75c2e12247ce28bf50a5245
