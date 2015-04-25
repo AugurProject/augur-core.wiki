@@ -19,7 +19,7 @@ Functions
 contract | address
 ---------|--------
 checkQuorum.se |
-buy&sellShares.se | 0xb0813c3fbcdc1ce133765eb19bb1988ee689949c
+buy&sellShares.se | 0xfde83609d8bd5e4bfd6479af2b1cb28c85f0bce7
 createBranch.se |
 p2pWagers.se |
 sendReputation.se |
