@@ -9,7 +9,7 @@ branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
 events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se | 0x61d90fd4c1c3502646153003ec4d5c177de0fb58
 fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
-markets.se | 0xaef3d1b4d10c31cf999b174dd3ce12421abb49e2
+markets.se | 0x75ee234fe5ef1cd493c2af38a2ae7d0d0cba01f5
 reporting.se | 0xd1f7f020f24abca582366ec80ce2fef6c3c22233
 whitelist.se | 0x21dbe4a05a9174e96e6c6bc1e05a7096338cb0d6
 
