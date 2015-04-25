@@ -22,7 +22,7 @@ checkQuorum.se | 0x4eaa7a8b00107bbc11909e327e163b067fd3cfb9
 buy&sellShares.se | 0xfde83609d8bd5e4bfd6479af2b1cb28c85f0bce7
 createBranch.se | 0x5c955b31ac72c83ffd7562aed4e2100b2ba09a3b
 p2pWagers.se |
-sendReputation.se |
+sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se |
 makeReports.se |
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
