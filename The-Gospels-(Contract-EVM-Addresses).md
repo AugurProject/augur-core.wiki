@@ -23,7 +23,7 @@ buy&sellShares.se | 0xfde83609d8bd5e4bfd6479af2b1cb28c85f0bce7
 createBranch.se | 0x5c955b31ac72c83ffd7562aed4e2100b2ba09a3b
 p2pWagers.se |
 sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
-transferShares.se |
+transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
 makeReports.se |
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
 createMarket.se | 0x386acc6b970aea7c6f9b87e7622d2ae7c18d377a
