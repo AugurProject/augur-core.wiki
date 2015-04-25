@@ -18,16 +18,16 @@ Functions
 
 contract | address
 ---------|--------
-checkQuorum.se | 0xa0f9b118329cf0c6d300140f51195961e5c30044
-buy&sellShares.se | 0x04f063bfbd102f58b514d1cbd2843882e210ba83
-createBranch.se | 0x4ff62a9697c0935409220aec6e59ee07c46e0145
-p2pWagers.se | 0x45077327d89f04c8b892ae0872e5c31fc0447288
-sendReputation.se | 0xdd51f21a5abdd335aa629406aab7a6d54082a36f
-transferShares.se | 0x062e87b42cce6c3ba6eefeeded1ca3d1e2e756c7
-makeReports.se | 0x793d12aa685fd66775b9542af7111f0a57bbb7c0
+checkQuorum.se |
+buy&sellShares.se | 0x144ad24e5e5ba2ed75dae57864cecbe99c4188f7
+createBranch.se |
+p2pWagers.se |
+sendReputation.se |
+transferShares.se |
+makeReports.se |
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
 createMarket.se | 0x326cfb518ffa0544702664381969977c5bdb0c33
-closeMarket.se | 0xf365b989d905a63157af2885c3d5bf03d68be3cb
+closeMarket.se |
 dispatch.se | 0x9bb646e3137f1d43e4a31bf8a6377c299f26727d
 
 Consensus
