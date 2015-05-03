@@ -24,7 +24,7 @@ createBranch.se | 0x5c955b31ac72c83ffd7562aed4e2100b2ba09a3b
 p2pWagers.se | 0x7c2bbb3045fd8b39d28f4b4a5682dbec9a710771
 sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
-makeReports.se | 0x72f249c06299308e5b7aaaa4d155ed61a1f66671
+makeReports.se | 0x32bfb5724874b209193aa0fca45b1f337b27e9b5
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
 createMarket.se | 0x386acc6b970aea7c6f9b87e7622d2ae7c18d377a
 closeMarket.se | 0xb0e93253a008ce80f4c26152da3869225c716ce3
