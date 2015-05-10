@@ -26,7 +26,7 @@ sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
 makeReports.se | 0x32bfb5724874b209193aa0fca45b1f337b27e9b5
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
-createMarket.se | 0x2303f6b69e1d7662320819af027d88a9e350ebfb
+createMarket.se | 0xb8555091be5c8b8fc77449bb203717959079c29a
 closeMarket.se | 0xb0e93253a008ce80f4c26152da3869225c716ce3
 dispatch.se | 0x6c2af20ef783f0f16bc0eb499462b888e57c9fbf
 
