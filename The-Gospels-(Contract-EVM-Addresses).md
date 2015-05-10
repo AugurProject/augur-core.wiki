@@ -9,7 +9,7 @@ branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
 events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se | 0x61d90fd4c1c3502646153003ec4d5c177de0fb58
 fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
-markets.se | 0x417fca70f33e266fa50e86fec9de43193b2df36f
+markets.se | 0xf05a77b6473c68a44e73d8f0248190d16a53f9f5
 reporting.se | 0xd1f7f020f24abca582366ec80ce2fef6c3c22233
 whitelist.se | 0x21dbe4a05a9174e96e6c6bc1e05a7096338cb0d6
 
@@ -26,7 +26,7 @@ sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
 makeReports.se | 0x32bfb5724874b209193aa0fca45b1f337b27e9b5
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
-createMarket.se | 0xf05a77b6473c68a44e73d8f0248190d16a53f9f5
+createMarket.se | 0x2303f6b69e1d7662320819af027d88a9e350ebfb
 closeMarket.se | 0xb0e93253a008ce80f4c26152da3869225c716ce3
 dispatch.se | 0x6c2af20ef783f0f16bc0eb499462b888e57c9fbf
 
