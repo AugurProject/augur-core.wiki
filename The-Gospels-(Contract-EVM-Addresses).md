@@ -28,7 +28,7 @@ makeReports.se | 0x32bfb5724874b209193aa0fca45b1f337b27e9b5
 createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
 createMarket.se | 0x0568c631465eca542affb4bd3c72d1d2ee222c06
 closeMarket.se | 0xb0e93253a008ce80f4c26152da3869225c716ce3
-dispatch.se | 0x6c2af20ef783f0f16bc0eb499462b888e57c9fbf
+dispatch.se | 0x662f95de5a6c500de0b35b73f4b48d740d267482
 
 Consensus
 ---------
