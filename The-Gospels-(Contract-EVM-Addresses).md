@@ -10,7 +10,7 @@ events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se | 0x61d90fd4c1c3502646153003ec4d5c177de0fb58
 fxpFunctions.se | 0xdaf26192091449d14c03026f79272e410fce0908
 markets.se | 0x2303f6b69e1d7662320819af027d88a9e350ebfb
-reporting.se | 0xd1f7f020f24abca582366ec80ce2fef6c3c22233
+reporting.se | 0xead0c9a9bd9546f476337a79e3d9bc8875241e61
 whitelist.se | 0x21dbe4a05a9174e96e6c6bc1e05a7096338cb0d6
 
 Functions
