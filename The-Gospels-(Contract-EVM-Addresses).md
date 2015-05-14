@@ -20,7 +20,7 @@ contract | address
 ---------|--------
 checkQuorum.se | 0xe9aaab4aff0cf06e62d2442ae0f68660882e5a67
 buy&sellShares.se | 0xb8555091be5c8b8fc77449bb203717959079c29a
-createBranch.se | 0x5c955b31ac72c83ffd7562aed4e2100b2ba09a3b
+createBranch.se | 0x3e14c676cd6cca63893e32a6117d42ac10cd28c1
 p2pWagers.se | 0x7c2bbb3045fd8b39d28f4b4a5682dbec9a710771
 sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
