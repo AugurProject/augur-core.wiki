@@ -4,7 +4,7 @@ Data and API
 contract | address
 ---------|--------
 cash.se | 0xf1d413688a330839177173ce98c86529d0da6e5c
-info.se | 0x910b359bb5b2c2857c1d3b7f207a08f3f25c4a8b
+info.se | 0xbc30f07070198b4cc5981563cece6ea38226a08e
 branches.se | 0x13dc5836cd5638d0b81a1ba8377a7852d41b5bbe
 events.se | 0xb71464588fc19165cbdd1e6e8150c40df544467b
 expiringEvents.se | 0x61d90fd4c1c3502646153003ec4d5c177de0fb58
@@ -25,8 +25,8 @@ p2pWagers.se | 0x7c2bbb3045fd8b39d28f4b4a5682dbec9a710771
 sendReputation.se | 0x049487d32b727be98a4c8b58c4eab6521791f288
 transferShares.se | 0x78da82256f5775df22eee51096d27666772b592d
 makeReports.se | 0x32bfb5724874b209193aa0fca45b1f337b27e9b5
-createEvent.se | 0xcae6d5912033d66650894e2ae8c2f7502eaba15c
-createMarket.se | 0x0568c631465eca542affb4bd3c72d1d2ee222c06
+createEvent.se | 0xbdb874db54d8874ac255c731e5fd14c64a21228f
+createMarket.se | 0x5624355f867c4d6008a613525cb321d7f450178e
 closeMarket.se | 0xb0e93253a008ce80f4c26152da3869225c716ce3
 dispatch.se | 0x662f95de5a6c500de0b35b73f4b48d740d267482
 
