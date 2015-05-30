@@ -17,7 +17,7 @@ closeMarketOne | 0xcbd4763be1ce8a957c3468eb5cb7b7bcbde8409c
 closeMarketTwo | 0xb840c8ed2063a86b950c9257b133dc416ae7f8f1
 closeMarketFour | 0x652f9bfcdbca9be878bd871887daeb07643eb015
 closeMarketEight | 0xfbc3d545430b73168d80342af66c6a107e75a9b6
-dispatch | 0xd14a08702f2ada37c351011300f050e5f1a6abe1
+dispatch | 0x121ea5ed4eb0f538a0f9a7b34cdf3d869b1661ff
 
 Consensus
 ---------
@@ -31,12 +31,12 @@ score | 0x8c49af1fbd2d5bfbe2e9f1392cd32fc43419e028
 adjust | 0xd549223541ea70e1f1b764d1e9bda88c7c37ee29
 resolve | 0x40622a7635deb2b2dd6cdd317c576e4b5323912f
 payout | 0x07e41da61e7c629ae33982df4c01f087a08642a5
-redeem_interpolate | 0xa4cd13a89abf2c6711e0421dd91e48c622f9f094
-redeem_center | 0x2c1e6ea080849e9c9d852728596f6cfd943f8779
-redeem_score | 0xeaab62b26e60d0a3600641b8e760914988fb5644
-redeem_adjust | 0x8a3d551785c28ff4dfd5faaa2da215f6dbd93821
-redeem_resolve | 0x8ca8b54b900e708ed05e2ec663ba4f6481ea0c60
-redeem_payout | 0xb09422ff655cfcf0e0892ea73cb84f4f219030c7
+redeem_interpolate | 0x3ecaed5949e121926991d9fde8ac0c212e6fbff4
+redeem_center | 0x6621d0c3c37fea879ce067f5e85c80f08ffa5e7f
+redeem_score | 0x67c24963ecbd80dace23438538792ed45f951d30
+redeem_adjust | 0x836e390bdd195b54c50d665a01abbdf3337fa42d
+redeem_resolve | 0xcbc70f0a25977dc2e6dec54fd53769f755de4cd6
+redeem_payout | 0xb612eb2dc2be63445e541eaad4906580cff1557e
 
 Data and api
 ------------
