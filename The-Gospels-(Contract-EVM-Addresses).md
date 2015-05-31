@@ -25,13 +25,13 @@ Consensus
 contract | address
 ---------|--------
 statistics | 0x3bf005562f0bc9854329fe5976a64ecca869298b
-interpolate | 0x554bb0bafa1760d17ebec20c667773f5a86f0ce4
+interpolate | 0x879b57c39da3ab4ad6835e5d65230adf5026c033
 center | 0x357938a55923451c8485fab9f7d148f53fa1005d
 score | 0x8c49af1fbd2d5bfbe2e9f1392cd32fc43419e028
 adjust | 0x5fb166f1c390f7c48253876abe9a342a4a4ad9bd
 resolve | 0x01329dc6cf3eeb7409f309f136a944064e04bacb
 payout | 0x07e41da61e7c629ae33982df4c01f087a08642a5
-redeem_interpolate | 0x499bee78b5799ede28a437467601cdfd5f9f2076
+redeem_interpolate | 0xccdbabc32840c6ee9ec7b1ced36bd6f17063d3fc
 redeem_center | 0x6621d0c3c37fea879ce067f5e85c80f08ffa5e7f
 redeem_score | 0x238ea089e5f7bdc776d7a995f4c0a4e37c36ea37
 redeem_adjust | 0x6d5793203371b50670aa62a558a44d99aceb1404
