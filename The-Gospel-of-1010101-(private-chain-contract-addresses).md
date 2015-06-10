@@ -3,51 +3,51 @@ Functions
 
 contract | address
 ---------|--------
-checkQuorum | 0xe6379025bb7c3f852da61849811558f5d62b8128
-buy&sellShares | 0xcb7bd8844fa255552bb67e1bae73aa7617722b20
-createBranch | 0x66b4847e054e0d5e081770e528f2a6ec671c9123
-p2pWagers | 0x9927103dda6e22f992a5339d7e9422770690d413
-sendReputation | 0x76997b57293a5c10ee61a147d5f014017c964c7b
-transferShares | 0x66b2113014f16976b1faae214a4b7343e67c1353
-makeReports | 0xaba73cc745dc7aa897b462f16fcbd7036b7caa26
-createEvent | 0x82709f2c9c03edd3dbcf076574a1443b818a8988
-createMarket | 0x08cd573bd68f36b62b33b0c6d6291fd53f39b17b
-closeMarket | 0x1a49bdafa6673c694a702ab43b505ca42239a9cc
-closeMarketOne | 0xea16cc05849acf2b50d3418b7238ed1fdde999e1
-closeMarketTwo | 0xf1926b5eaafd53020400721f467fd99bf3911906
-closeMarketFour | 0xf71f983590f761b7e6813c5c6c1f6766dc0ca74c
-closeMarketEight | 0xe8d973ffa44a06d8e2846125023b64b62217538a
-dispatch | 0xc55096866c75fe298dff4ff86ca068b19f30fa17
+checkQuorum | 0xed6213d5d9b1859f92440f7e4d43b61a9f77d210
+buy&sellShares | 0x5a6e7f6203fc0ea51b5878ee082d26293646f5b7
+createBranch | 0x6efc702fc3393eabe505f0666a884c2139bda6e3
+p2pWagers | 0x4132424e34e2d3a49d194fe0381fa7ce17c19e23
+sendReputation | 0xcc82a93b5d69fec0fe2c7b38007f5144f9c836b1
+transferShares | 0xcbcbb116d60fbccf30ad48192f9025bab4b0f721
+makeReports | 0xb8ffb2e922ef10b43a0b1e4fe1e7762e78d3cd17
+createEvent | 0x6ea5c1e8e7941f715658c61fbf2f427c4d08f097
+createMarket | 0xb23f15281550dd655fc9b712fe1dfecabfdcff67
+closeMarket | 0xa907b9542a859875d5c9dd7d0709895dbfaa15fe
+closeMarketOne | 0x0df463164cb8fae03ff2b22a0974513c3769fa6d
+closeMarketTwo | 0x09997155f309662a510a896affbc2e437fbbec10
+closeMarketFour | 0xeddaf9bc9b2dffbfcb256f02413cbd108585d008
+closeMarketEight | 0x082f8228b11dde30d3c49efd2e4d832eb613e2c1
+dispatch | 0x7e7f148832e635b18257986fb2910a31bc4181fc
 
 Data and api
 ------------
 
 contract | address
 ---------|--------
-cash | 0xc1886f69d49f84294e868d01abb9841fd962f866
-info | 0x09530a209377fe25c685ecc498ef786a9af77273
-branches | 0x6e4d89cd7274cc8e3e9b8c4bb1218227492cb784
-events | 0xfea98538a128e61eb0f7b7f6656ac7e1a951991e
-expiringEvents | 0xafc138a4f948ef50dad3450d39194c99c6e16f7e
-fxpFunctions | 0x446aca1c16dd91f216abca9ce04f85e1a7d2c255
-markets | 0x1f8c4faa09ff4650866bd196afd8e295f8cf2d83
-reporting | 0x273cec5bae9bcd16f825ddfeb84b6e3c29d0c46f
+cash | 0x9c26c31b01c1f1f4655b3da6d5f9c7f2b9e973b5
+info | 0xcd32fb978ada02f664714b4735165ab72e26a016
+branches | 0xbfaceed300c544af334af012afd82e01f0a426b5
+events | 0x7bd1bad43e056e76788c782cb56e61c2d983f0d0
+expiringEvents | 0xa3632e2270a8c0d5be104eebeac7aac9781ef836
+fxpFunctions | 0x7d25f2ded9076d468f6cc7e84d1e9a01f587a96a
+markets | 0xead2da8fa2af61115a496a94309ef1ae72112149
+reporting | 0x003d0ccd33461fdb61c4c2ab944756f80875ea7d
 
 Consensus
 ---------
 
 contract | address
 ---------|--------
-statistics | 0xe3040cf58d5661ecddd46b68987cfc77b4812f88
-interpolate | 0xfbbf0a3f230f05822ed29ed0ca4cda22b7433b0a
-center | 0x390135c32b458f6db621fb3a954106d5efb7d0d3
-score | 0x36d83f62922b02d1fec77269fa811c6b9733cb3d
-adjust | 0xf3f1d2e024dcf4b158858ce0c204e33134fe8cb7
-resolve | 0x495d19ea467f118babc5c0c226e295d36bead152
-payout | 0x4ef06b95ba4a39437d72ca8079005dc660d4084d
-redeem_interpolate | 0x8fb4c8387adf97a9da6da1d88c252d6562687d92
-redeem_center | 0x1a8fdb0c9adfcb959bab99c4e8b9ca3a93e7be6b
-redeem_score | 0x5191d9959548cd21afed9f5dc673c4c99b980347
-redeem_adjust | 0x9dc881be6ff3ba0bd1f768fa3162bf0dbc5f6273
-redeem_resolve | 0xe60de9e911b6476167f5e5da7846cf83efbf8e94
-redeem_payout | 0x58cfbf3f520e6f1da875946d6c740886d0800095
+statistics | 0x74908136b62e28dd0f18e8a4bea1a0cbfd2946fb
+interpolate | 0x84cbcc851058b82db2402ed5183c1b704e4d2640
+center | 0x7ababbb997cfd2ca749f4a819c39a7686d0129ec
+score | 0x1659240ed188069f66ffbe7f0a801f26bbe41191
+adjust | 0xe690b9507dd9277194ee211eef7cccf6d77bc82b
+resolve | 0xca7df70f683c5d9a1f6667157ccac5ddf27023b0
+payout | 0x287c661b62f634433ae278123ef954ff9fa2ab80
+redeem_interpolate | 0x6b59a0be9699428c4b5643ccce91d8c21da3c05c
+redeem_center | 0xb7f32ad688f7a46261d1812272cde5ad862f2f53
+redeem_score | 0x0296def27bb07ebd63766e855966dd515a4afde4
+redeem_adjust | 0xa7ed4596dcaa6c71773d0fff88697b98f7858435
+redeem_resolve | 0xcc68ef8a0e1afb601b6df6f0c9e36df05fe1bca4
+redeem_payout | 0x16990e5010d23e7af95779c8dc91332fb1c3e666
