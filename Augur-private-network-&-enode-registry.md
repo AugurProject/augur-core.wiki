@@ -3,7 +3,7 @@ Augur private network
 
 In a effort to maintain a stable enviornment for development and testing of Augur, we are using a private chain on the ethereum network.  This is accessed by adding the following additional geth startup paramaters:
 
-`--networkid 1010101 --protocolversion 70  --datadir "/some/different/data/dir" --bootnodes "...see below..."`
+`--networkid 1010101 --protocolversion 71  --datadir "/some/different/data/dir" --bootnodes "...see below..."`
 
 Augur node registry
 -------------------
