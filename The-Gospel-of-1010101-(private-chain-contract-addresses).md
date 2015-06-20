@@ -17,7 +17,7 @@ closeMarketOne | 0x08558b6e4fcc0dfd09f1507f17fe3edeaaafb137
 closeMarketTwo | 0x26bad3f2f51a83b59bfbc9cfb15257290bd0c981
 closeMarketFour | 0xb7a553f89b116809dfbabcb93de1ed51c50c7fd3
 closeMarketEight | 0x35185da9f690c18286895b933b3794e2aed0ee6d
-dispatch | 0x44c88fc0c8b4efc5c9708ae6e77473b8b162788c
+dispatch | 0xebedec1c398285ed9e213bec10096c6693b4cbf6
 
 Data and api
 ------------
