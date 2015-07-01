@@ -6,7 +6,7 @@ In a effort to maintain a stable environment for development and testing of Augu
 geth --networkid 1010101 --genesisnonce 1010101 --datadir ~/.ethereum_augur --bootnodes "" --shh --rpc --rpccorsdomain "http://localhost:8080 http://client.augur.net" --unlock primary console
 ```
 
-Augur node registry
+enode registry
 -------------------
 
 Below is a list of enodes we are running on our private network.  Use these to bootstrap into the private, Augur, Ethereum network with `--bootnodes [ space-seperated enodes ]`.
