@@ -18,5 +18,5 @@ user|enode
 [tinybike](https://github.com/tinybike) (anchor) | `enode://587aa127c580e61a26a74ab101bb15d03e121a720401f77647d41045eae88709b01136e30aba56d1feddff757d4a333f68b9a749acd6852f20ba16ef6e19855a@[::]:30303`
 [scottzer0](https://github.com/scottzer0) (pris) | `enode://e30a4cd1ec5ca4dbd19c40785d7d61363b44110cb20f27a21c5009ec20f68548b1d0705ba4483cb889cf835e0774db4df0f062054b412b0e17dae063c875939e@24.4.140.216:30303`
 [scottzer0](https://github.com/scottzer0) (valis) | `enode://421e3c654f6d18559b4624eafa00d8976f7e91113c6d549c9782de0552c25300ab2e127d45e134c63ffd7c7fe1da0a0f421dbeb87ed227abf6d660dd630c315e@[::]:30303`
-[ChrisCalderon](https://github.com/ChrisCalderon) | ?
+[ChrisCalderon](https://github.com/ChrisCalderon) | enode://9df14d03bb79f8015366ad45c955dd46165f2120c7e9858664c842fbf3b819246ab77e4fbc546196870540f2ff1254c3706559dc346023c16f224fed42763fb5@104.220.69.185:30303
 [carver](https://github.com/carver) | `enode://21f857e6a74af94c47671bbd380bef3b88c246933cfa0a7f17902bc62e66ac9e98ba57130043aa155779e6c8e70957d291fc74cf1a320c8ac262af228a101206@73.189.126.112:30303`
