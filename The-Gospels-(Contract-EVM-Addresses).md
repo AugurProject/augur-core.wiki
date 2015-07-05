@@ -39,7 +39,6 @@ Consensus
 contract | address
 ---------|--------
 statistics | 0xc9e4983d90f2cd9a83391c19e01f1a37551a4ae8
-interpolate | 0x6ac0f934609caabb8ebc294ccfdd34e6ae62e694
 center | 0x483fafce5e476792f726428b76a80abbb46522b9
 score | 0xbbd95558ff1dd01ba9e2f014da65c9394ef0ddea
 adjust | 0xa70f5e35b9d4891a36bdb13f1de37a3ecefd4feb
