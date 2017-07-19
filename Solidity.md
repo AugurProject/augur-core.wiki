@@ -11,7 +11,7 @@ Install with `npm install -g solium`.
 ### VSCode
 
 - [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
-- [open issue to add solium linting](https://github.com/juanfranblanco/vscode-solidity/issues/24)
+  - [open issue to add solium linting](https://github.com/juanfranblanco/vscode-solidity/issues/24)
 
 ### Sublime Text
 
