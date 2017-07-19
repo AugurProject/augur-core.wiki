@@ -1,8 +1,10 @@
 ## Tools
 
-### solium
+### [solium](https://github.com/duaraghav8/Solium)
 
 An extensible linter for solidity.
+
+The rules are documented in [comments at the top of each rule definition file](https://github.com/duaraghav8/Solium/tree/master/lib/rules).
 
 Install with `npm install -g solium`.
 
