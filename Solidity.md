@@ -19,7 +19,7 @@ Install with `npm install -g solium`.
 
 ### vim/neovim
 
-- [https://github.com/tomlion/vim-solidity](vim-solidity)
+- [vim-solidity](https://github.com/tomlion/vim-solidity)
 
 ### Atom
 
