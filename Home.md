@@ -1,2 +1,2 @@
-Welcome to the augur-serpent wiki!
+Welcome to the augur-core wiki!
 
