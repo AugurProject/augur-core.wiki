@@ -24,3 +24,4 @@ Install with `npm install -g solium`.
 ### Atom
 
 - [language-ethereum](https://atom.io/packages/language-ethereum), `apm install language-ethereum`
+- [linter-solium](https://github.com/travs/linter-solium), `apm install linter-solium`
