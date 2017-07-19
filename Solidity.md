@@ -8,6 +8,15 @@ Install with `npm install -g solium`.
 
 ## Editor support
 
+### Feature matrix
+
+| Editor       | Syntax highlighting | Linting | Debugging |
+| ------------ | ------------------- | ------- | --------- |
+| VSCode       | ✅                  |         |           |
+| Sublime Text | ✅                  | ✅      |           |
+| vim/neovim   | ✅                  |         |           |
+| Atom         | ✅                  | ✅      |            |
+
 ### VSCode
 
 - [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
@@ -16,6 +25,8 @@ Install with `npm install -g solium`.
 ### Sublime Text
 
 - [Ethereum package](https://packagecontrol.io/packages/Ethereum)
+- [Solium Gutter](https://packagecontrol.io/packages/Solium%20Gutter)
+- [SublimeLinter-contrib-solium](https://github.com/alexstep/SublimeLinter-contrib-solium)
 
 ### vim/neovim
 
