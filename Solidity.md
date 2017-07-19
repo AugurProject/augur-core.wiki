@@ -11,7 +11,7 @@ Install with `npm install -g solium`.
 ### Feature matrix
 
 | Editor       | Syntax highlighting | Linting | Debugging |
-| ------------ | ------------------- | ------- | --------- |
+| ------------ | :-----------------: | :-----: | :-------: |
 | VSCode       | ✅                  |         |           |
 | Sublime Text | ✅                  | ✅      |           |
 | vim/neovim   | ✅                  |         |           |
