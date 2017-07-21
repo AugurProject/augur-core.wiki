@@ -16,7 +16,7 @@ Install with `npm install -g solium`.
 | ------------ | :-----------------: | :-----: | :-------: |
 | VSCode       | ✅                  |         |           |
 | Sublime Text | ✅                  | ✅      |           |
-| vim/neovim   | ✅                  |         |           |
+| vim/neovim   | ✅                  | ✅      |           |
 | Atom         | ✅                  | ✅      |            |
 
 ### VSCode
@@ -42,6 +42,10 @@ Install with `npm install -g solium`.
 #### Highlighting
 
 - [vim-solidity](https://github.com/tomlion/vim-solidity)
+
+#### Linting
+
+- [neomake](https://github.com/neomake/neomake)
 
 ### Atom
 
