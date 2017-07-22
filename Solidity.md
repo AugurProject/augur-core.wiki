@@ -39,8 +39,8 @@ Install with `npm install -g solium`.
 
 #### Linting
 
+- [SublimeLinter-contrib-solium](https://github.com/alexstep/SublimeLinter-contrib-solium) (preferred)
 - [Solium Gutter](https://packagecontrol.io/packages/Solium%20Gutter)
-- [SublimeLinter-contrib-solium](https://github.com/alexstep/SublimeLinter-contrib-solium)
 
 ### vim/neovim
 
