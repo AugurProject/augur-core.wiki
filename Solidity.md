@@ -1,3 +1,8 @@
+## Style
+
+- [Official style guide](http://solidity.readthedocs.io/en/develop/style-guide.html)
+- [ConsenSys best practices](https://github.com/ConsenSys/smart-contract-best-practices)
+
 ## Tools
 
 ### [solium](https://github.com/duaraghav8/Solium)
