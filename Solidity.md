@@ -19,17 +19,17 @@ Install with `npm install -g solium`.
 
 | Editor       | Syntax highlighting | Linting | Debugging |
 | ------------ | :-----------------: | :-----: | :-------: |
-| VSCode       | ✅                  |         |           |
+| VSCode       | ✅                  | ✅      |           |
 | Sublime Text | ✅                  | ✅      |           |
 | vim/neovim   | ✅                  | ✅      |           |
-| Atom         | ✅                  | ✅      |            |
+| Atom         | ✅                  | ✅      |           |
 
 ### VSCode
 
-#### Highlighting
+#### Highlighting and linting
 
 - [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
-  - [open issue to add solium linting](https://github.com/juanfranblanco/vscode-solidity/issues/24)
+  - [open pull request to add linting](https://github.com/juanfranblanco/vscode-solidity/pull/27)
 
 ### Sublime Text
 
