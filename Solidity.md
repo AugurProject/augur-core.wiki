@@ -2,6 +2,7 @@
 
 - [Official style guide](http://solidity.readthedocs.io/en/develop/style-guide.html)
 - [ConsenSys best practices](https://github.com/ConsenSys/smart-contract-best-practices)
+- [Comment Format](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
 
 ## Tools
 
